@@ -1,0 +1,22 @@
+{
+    "name": "uiskz/ui",
+    "description": "Functionality and classes to interact with Core UI",
+    "keywords": ["core", "ui"],
+    "homepage": "https://github.com/uiskz/ui",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Uiskz\\Ui\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Dmitriy Gritsenko",
+            "email": "dg@uis.kz"
+        }
+    ],
+    "require": {
+        "php": ">=8.3.0",
+        "ext-mbstring": "*"
+    }
+}
